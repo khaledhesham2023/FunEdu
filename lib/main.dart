@@ -1,3 +1,5 @@
+import 'package:funedu/core/theme/app_theme.dart';
+import 'package:funedu/features/theme_demo.dart';
 import 'package:material_ui/material_ui.dart';
 
 void main() {
@@ -10,10 +12,10 @@ class FunEduApp extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
+      theme: AppTheme.light,
+      darkTheme: AppTheme.dark,
       debugShowCheckedModeBanner: false,
-      title: 'Fun Edu',
-      theme: ThemeData(colorScheme: .fromSeed(seedColor: Colors.deepPurple)),
-      home: const Scaffold(body: Center(child: Text('Fun Edu'))),
+      home: const Scaffold(body: ThemeDemo()),
     );
   }
 }

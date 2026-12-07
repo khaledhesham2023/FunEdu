@@ -6,6 +6,6 @@ abstract final class AppShadows {
   ];
 
   static const List<BoxShadow> soft = [
-    BoxShadow(color: Color(0xFF330000), blurRadius: 12, offset: Offset(0, 4)),
+    BoxShadow(color: Color(0x33000000), blurRadius: 12, offset: Offset(0, 4)),
   ];
 }
