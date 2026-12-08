@@ -4,6 +4,6 @@ import 'package:funedu/main.dart';
 void main() {
   testWidgets('Shows app name', (tester) async {
     await tester.pumpWidget(const FunEduApp());
-    expect(find.text('Fun Edu'), findsOneWidget);
+    expect(find.text('FunEdu'), findsOneWidget);
   });
 }

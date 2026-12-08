@@ -6,16 +6,38 @@ void main() {
   runApp(const FunEduApp());
 }
 
-class FunEduApp extends StatelessWidget {
+class FunEduApp extends StatefulWidget {
   const new({super.key});
+
+  @override
+  State<FunEduApp> createState() => _FunEduAppState();
+}
+
+class _FunEduAppState extends State<FunEduApp> {
+
+  ThemeMode _mode = ThemeMode.system;
 
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
       theme: AppTheme.light,
       darkTheme: AppTheme.dark,
+      themeMode: _mode,
       debugShowCheckedModeBanner: false,
-      home: const Scaffold(body: ThemeDemo()),
+      home: ThemeDemo(onToggleTheme: _toggleTheme),
     );
+  }
+
+  void _toggleTheme() {
+    final phoneIsDark =
+        MediaQuery.maybePlatformBrightnessOf(context) == Brightness.dark;
+    final isCurrentlyDark = switch(_mode){
+      ThemeMode.dark => true,
+      ThemeMode.light => false,
+      ThemeMode.system => phoneIsDark
+    };
+    setState(() {
+      _mode = isCurrentlyDark ? ThemeMode.light : ThemeMode.dark;
+    });
   }
 }
