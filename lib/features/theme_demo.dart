@@ -42,6 +42,7 @@ class ThemeDemo extends StatelessWidget {
         children: [
           Text('Phone: ${MediaQuery.platformBrightnessOf(context).name} | App:'
               ' ${Theme.of(context).brightness.name}'),
+          AppSpacing.gapV8,
           Text('Color Scheme', style: text.titleLarge),
           AppSpacing.gapV8,
           Wrap(
