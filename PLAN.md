@@ -78,7 +78,7 @@ leagues/{weekId}/members/{uid}          xp, name, avatarSnapshot
   *Learn:* project anatomy, pubspec, lints, `const`, why structure matters.
   *Done when:* app runs on emulator, `flutter analyze` is clean, first commit made.
 
-- [ ] **Task 2 — Design system: theme, colors, typography**
+- [x] **Task 2 — Design system: theme, colors, typography**
   Build `AppColors`, `AppTextStyles`, `ThemeData` (light + dark), spacing constants, custom fonts.
   *Learn:* `ThemeData`, `ColorScheme`, `ThemeExtension`, `Theme.of(context)`, `MediaQuery`.
   *Done when:* a demo page shows all colors and text styles from the theme; no hard-coded colors outside `core/theme`.
