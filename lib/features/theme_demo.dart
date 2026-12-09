@@ -1,6 +1,9 @@
+import 'package:funedu/core/theme/app_colors.dart';
 import 'package:funedu/core/theme/game_colors.dart';
 import 'package:funedu/core/theme/styles/app_radius.dart';
 import 'package:funedu/core/theme/styles/app_spacing.dart';
+import 'package:funedu/core/widgets/chunky_button.dart';
+import 'package:funedu/core/widgets/lesson_progress_bar.dart';
 import 'package:material_ui/material_ui.dart';
 
 class ThemeDemo extends StatelessWidget {
@@ -154,11 +157,28 @@ class ThemeDemo extends StatelessWidget {
                 ),
                 AppSpacing.gapV8,
               ],),
-          )
+          ),
+          const ChunkyButton(
+              label: Text('Click me!', style:
+              TextStyle(color: AppColors.white),),
+              onTap: _onTapping,
+              color: AppColors.primary,
+              shadowColor: AppColors.primaryDark,
+              width: double.infinity),
+          AppSpacing.gapV8,
+          LessonProgressBar(
+              height: 20,
+              color: context.gameColors.success,
+              value: 0.6),
+          AppSpacing.gapV8
         ],
       ),
     );
   }
+}
+
+void _onTapping(){
+  print('Button Tapped');
 }
 
 class _ColorSwatch extends StatelessWidget {
