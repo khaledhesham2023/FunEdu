@@ -1,5 +1,6 @@
 import 'package:funedu/core/theme/app_theme.dart';
 import 'package:funedu/features/theme_demo.dart';
+import 'package:funedu/features/widget_gallery.dart';
 import 'package:material_ui/material_ui.dart';
 
 void main() {
@@ -24,7 +25,7 @@ class _FunEduAppState extends State<FunEduApp> {
       darkTheme: AppTheme.dark,
       themeMode: _mode,
       debugShowCheckedModeBanner: false,
-      home: ThemeDemo(onToggleTheme: _toggleTheme),
+      home: const WidgetGallery(),
     );
   }
 

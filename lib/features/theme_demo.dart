@@ -4,6 +4,7 @@ import 'package:funedu/core/theme/styles/app_radius.dart';
 import 'package:funedu/core/theme/styles/app_spacing.dart';
 import 'package:funedu/core/widgets/chunky_button.dart';
 import 'package:funedu/core/widgets/lesson_progress_bar.dart';
+import 'package:logger/logger.dart';
 import 'package:material_ui/material_ui.dart';
 
 class ThemeDemo extends StatelessWidget {
@@ -178,7 +179,7 @@ class ThemeDemo extends StatelessWidget {
 }
 
 void _onTapping(){
-  print('Button Tapped');
+  Logger().d('Button clicked');
 }
 
 class _ColorSwatch extends StatelessWidget {
