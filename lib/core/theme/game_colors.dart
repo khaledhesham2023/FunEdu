@@ -87,23 +87,24 @@ class GameColors extends ThemeExtension<GameColors> {
   }
 
   @override
-  GameColors lerp(GameColors? other,
-      double t,) {
+  GameColors lerp(GameColors? other, double t) {
     if (other == null) return this;
     return GameColors(
-        success: Color.lerp(success, other.success, t)!,
-        successShadow: Color.lerp(successShadow, other.successShadow, t)!,
-        error: Color.lerp(error, other.error, t)!,
-        errorShadow: Color.lerp(errorShadow, other.errorShadow, t)!,
-        coin: Color.lerp(coin, other.coin, t)!,
-        gem: Color.lerp(gem, other.gem, t)!,
-        heart: Color.lerp(heart,other.heart,t)!,
-        streak: Color.lerp(streak, other.streak, t)!,
-        tile: Color.lerp(tile, other.tile, t)!,
-        tileShadow: Color.lerp(tileShadow, other.tileShadow, t)!,
-        backgroundGradient: Gradient.lerp(
-            backgroundGradient, other.backgroundGradient, t
-        )!
+      success: Color.lerp(success, other.success, t)!,
+      successShadow: Color.lerp(successShadow, other.successShadow, t)!,
+      error: Color.lerp(error, other.error, t)!,
+      errorShadow: Color.lerp(errorShadow, other.errorShadow, t)!,
+      coin: Color.lerp(coin, other.coin, t)!,
+      gem: Color.lerp(gem, other.gem, t)!,
+      heart: Color.lerp(heart, other.heart, t)!,
+      streak: Color.lerp(streak, other.streak, t)!,
+      tile: Color.lerp(tile, other.tile, t)!,
+      tileShadow: Color.lerp(tileShadow, other.tileShadow, t)!,
+      backgroundGradient: Gradient.lerp(
+        backgroundGradient,
+        other.backgroundGradient,
+        t,
+      )!,
     );
   }
 }

@@ -1,6 +1,6 @@
 import 'package:material_ui/material_ui.dart';
 
-abstract final class AppSpacing{
+abstract final class AppSpacing {
   static const double xxs = 2;
   static const double xs = 4;
   static const double sm = 8;
@@ -11,9 +11,9 @@ abstract final class AppSpacing{
   static const double xxxl = 48;
 
   static const EdgeInsets screenPadding = EdgeInsets.symmetric(
-      horizontal: lg,
-      vertical: lg)
-  ;
+    horizontal: lg,
+    vertical: lg,
+  );
 
   static const SizedBox gapH8 = SizedBox(width: sm);
   static const SizedBox gapH16 = SizedBox(width: lg);

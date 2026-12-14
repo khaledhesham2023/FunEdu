@@ -40,11 +40,11 @@ class _WidgetGalleryState extends State<WidgetGallery> {
           AppSpacing.gapV8,
           LessonProgressBar(value: _progress, color: AppColors.success),
           AppSpacing.gapV8,
-          Text('Option Tiles',style: Theme.of(context).textTheme.titleLarge,),
+          Text('Option Tiles', style: Theme.of(context).textTheme.titleLarge),
           AppSpacing.gapV8,
-          for(final s in OptionState.values)...[
-            OptionTile(text: s.name, state: s,),
-            AppSpacing.gapV8
+          for (final s in OptionState.values) ...[
+            OptionTile(text: s.name, state: s),
+            AppSpacing.gapV8,
           ],
           Text('Buttons', style: Theme.of(context).textTheme.titleLarge),
           AppSpacing.gapV8,
@@ -70,37 +70,36 @@ class _WidgetGalleryState extends State<WidgetGallery> {
             ],
           ),
           AppSpacing.gapV8,
-          Text('Tap to answer',
-            style: Theme.of(context).textTheme.titleMedium,),
+          Text('Tap to answer', style: Theme.of(context).textTheme.titleMedium),
           AppSpacing.gapV8,
           Column(
             children: [
-              for (int i = 0; i <= answers.length - 1; i++)...[
-                    OptionTile(
-                      text: answers[i],
-                      onTap: () => setState(() => _selected = i),
-                      state: _selected == i
-                          ? OptionState.selected
-                          : OptionState.idle,
-                      key: ValueKey(answers[i]),
-                    ),
-                    AppSpacing.gapV8,
-                  ],
+              for (int i = 0; i <= answers.length - 1; i++) ...[
+                OptionTile(
+                  text: answers[i],
+                  onTap: () => setState(() => _selected = i),
+                  state: _selected == i
+                      ? OptionState.selected
+                      : OptionState.idle,
+                  key: ValueKey(answers[i]),
+                ),
+                AppSpacing.gapV8,
+              ],
               AppSpacing.gapV8,
             ],
           ),
           AppSpacing.gapV8,
           ChunkyButton(
-              label: const Text('Lose a heart'),
-              color: AppColors.primary,
-              shadowColor: AppColors.primaryDark,
-              onTap: () =>
-              setState(() {
-                if (_hearts > 0) {
-                  _hearts = _hearts - 1;
-                }
-              }),
-            )],
+            label: const Text('Lose a heart'),
+            color: AppColors.primary,
+            shadowColor: AppColors.primaryDark,
+            onTap: () => setState(() {
+              if (_hearts > 0) {
+                _hearts = _hearts - 1;
+              }
+            }),
+          ),
+        ],
       ),
     );
   }

@@ -29,18 +29,20 @@ class ChunkyButton extends StatefulWidget {
 
 class _ChunkyButtonState extends State<ChunkyButton> {
   bool _pressed = false;
-  void _onDown(TapDownDetails _){
+  void _onDown(TapDownDetails _) {
     setState(() {
       _pressed = true;
     });
   }
-  void _onUp(TapUpDetails _){
+
+  void _onUp(TapUpDetails _) {
     setState(() {
       _pressed = false;
     });
     widget.onTap?.call();
   }
-  void _onCancel(){
+
+  void _onCancel() {
     setState(() {
       _pressed = false;
     });
@@ -59,15 +61,15 @@ class _ChunkyButtonState extends State<ChunkyButton> {
         duration: AppDurations.fast,
         margin: EdgeInsets.only(
           top: _pressed ? widget.depth : 0,
-          bottom: _pressed ? 0 : widget.depth
+          bottom: _pressed ? 0 : widget.depth,
         ),
         decoration: BoxDecoration(
           color: enabled ? widget.color : AppColors.grey300,
           borderRadius: AppRadius.lgAll,
           boxShadow: AppShadows.chunky(
-              enabled ? widget.shadowColor : AppColors.grey500,
-              depth: _pressed ? 0 : widget.depth
-          )
+            enabled ? widget.shadowColor : AppColors.grey500,
+            depth: _pressed ? 0 : widget.depth,
+          ),
         ),
         child: Padding(
           padding: const EdgeInsetsGeometry.all(AppSpacing.lg),

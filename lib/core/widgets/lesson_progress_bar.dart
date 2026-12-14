@@ -32,11 +32,11 @@ class LessonProgressBar extends StatelessWidget {
             curve: Curves.easeInOut,
             widthFactor: safeValue,
             alignment: Alignment.centerLeft,
-            child: Container(decoration:
-            BoxDecoration(
+            child: Container(
+              decoration: BoxDecoration(
                 color: color,
-                borderRadius: AppRadius.pillAll
-            )
+                borderRadius: AppRadius.pillAll,
+              ),
             ),
           ),
         ],

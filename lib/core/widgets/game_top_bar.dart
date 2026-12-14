@@ -21,24 +21,18 @@ class GameTopBar extends StatelessWidget implements PreferredSizeWidget {
     return SafeArea(
       child: Padding(
         padding: const EdgeInsetsGeometry.all(AppSpacing.lg),
-        child: Row(mainAxisAlignment: MainAxisAlignment.spaceBetween,
-        children: [
-          StatBadge(
+        child: Row(
+          mainAxisAlignment: MainAxisAlignment.spaceBetween,
+          children: [
+            StatBadge(
               icon: Icons.local_fire_department,
               value: streak,
-              color: colors.streak
-          ),
-          StatBadge(
-              icon: Icons.diamond,
-              value: gems,
-              color: colors.gem
-          ),
-          StatBadge(
-              icon: Icons.favorite,
-              value: hearts,
-              color: colors.heart
-          )
-        ],),
+              color: colors.streak,
+            ),
+            StatBadge(icon: Icons.diamond, value: gems, color: colors.gem),
+            StatBadge(icon: Icons.favorite, value: hearts, color: colors.heart),
+          ],
+        ),
       ),
     );
   }

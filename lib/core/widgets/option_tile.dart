@@ -32,8 +32,9 @@ class OptionTile extends StatelessWidget {
       width: double.infinity,
       label: Text(
         text,
-        style: Theme.of(context).
-        textTheme.titleMedium?.copyWith(color: AppColors.white)),
+        style: Theme.of(context).textTheme.titleMedium
+            ?.copyWith(color: AppColors.white),
+      ),
       onTap: onTap,
     );
   }

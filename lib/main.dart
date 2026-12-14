@@ -14,7 +14,6 @@ class FunEduApp extends StatefulWidget {
 }
 
 class _FunEduAppState extends State<FunEduApp> {
-
   ThemeMode _mode = ThemeMode.system;
 
   @override
@@ -24,17 +23,17 @@ class _FunEduAppState extends State<FunEduApp> {
       darkTheme: AppTheme.dark,
       themeMode: _mode,
       debugShowCheckedModeBanner: false,
-      home: ThemeDemo(onToggleTheme: _toggleTheme,),
+      home: ThemeDemo(onToggleTheme: _toggleTheme),
     );
   }
 
   void _toggleTheme() {
     final phoneIsDark =
         MediaQuery.maybePlatformBrightnessOf(context) == Brightness.dark;
-    final isCurrentlyDark = switch(_mode){
+    final isCurrentlyDark = switch (_mode) {
       ThemeMode.dark => true,
       ThemeMode.light => false,
-      ThemeMode.system => phoneIsDark
+      ThemeMode.system => phoneIsDark,
     };
     setState(() {
       _mode = isCurrentlyDark ? ThemeMode.light : ThemeMode.dark;
