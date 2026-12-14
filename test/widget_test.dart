@@ -11,7 +11,7 @@ void main() {
 
   testWidgets('toggles to dark mode', (tester) async {
     await tester.pumpWidget(const FunEduApp());
-    await tester.tap(find.byType(IconButton));
+    await tester.tap(find.byTooltip('Toggle theme'));
     await tester.pumpAndSettle();
     expect(
         Theme.of(tester.element(find.byType(ThemeDemo))).brightness,

@@ -83,7 +83,7 @@ leagues/{weekId}/members/{uid}          xp, name, avatarSnapshot
   *Learn:* `ThemeData`, `ColorScheme`, `ThemeExtension`, `Theme.of(context)`, `MediaQuery`.
   *Done when:* a demo page shows all colors and text styles from the theme; no hard-coded colors outside `core/theme`.
 
-- [ ] **Task 3 — Reusable widgets kit (the "chunky" 3D button and friends)**
+- [x] **Task 3 — Reusable widgets kit (the "chunky" 3D button and friends)**
   The Duolingo-style pressable button (shadow that shrinks on press), progress bar, option tile, top bar with hearts/streak/gems.
   *Learn:* `StatelessWidget` vs `StatefulWidget`, `GestureDetector`, `AnimatedContainer`, composition, widget keys.
   *Done when:* widgets live in `core/widgets`, accept parameters (color, enabled, onTap), and a gallery page shows every state.

@@ -6,13 +6,13 @@ import 'package:material_ui/material_ui.dart';
 class GameTopBar extends StatelessWidget implements PreferredSizeWidget {
   const new({
     required this.hearts,
-    required this.streaks,
+    required this.streak,
     required this.gems,
     super.key,
   });
 
   final int hearts;
-  final int streaks;
+  final int streak;
   final int gems;
 
   @override
@@ -25,7 +25,7 @@ class GameTopBar extends StatelessWidget implements PreferredSizeWidget {
         children: [
           StatBadge(
               icon: Icons.local_fire_department,
-              value: streaks,
+              value: streak,
               color: colors.streak
           ),
           StatBadge(

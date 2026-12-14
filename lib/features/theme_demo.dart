@@ -4,6 +4,7 @@ import 'package:funedu/core/theme/styles/app_radius.dart';
 import 'package:funedu/core/theme/styles/app_spacing.dart';
 import 'package:funedu/core/widgets/chunky_button.dart';
 import 'package:funedu/core/widgets/lesson_progress_bar.dart';
+import 'package:funedu/features/widget_gallery.dart';
 import 'package:logger/logger.dart';
 import 'package:material_ui/material_ui.dart';
 
@@ -36,10 +37,20 @@ class ThemeDemo extends StatelessWidget {
     return Scaffold(
       appBar: AppBar(title: const Text('FunEdu'), actions: [
         IconButton(
+          tooltip: 'Toggle theme',
             onPressed: onToggleTheme,
             icon: Icon(
                 Theme.of(context).brightness == Brightness.dark
-                    ? Icons.light_mode : Icons.dark_mode)),
+                    ? Icons.light_mode : Icons.dark_mode)
+        ),
+        IconButton(
+            tooltip: 'Widget gallery',
+            onPressed: (){
+          Navigator.of(context).push(
+              MaterialPageRoute<void>(
+                  builder: (context) => const WidgetGallery()
+          ));
+        }, icon: const Icon(Icons.widgets))
       ],),
       body: ListView(
         padding: AppSpacing.screenPadding,
